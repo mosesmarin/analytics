@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_rfm_analytics",
+  "source_file": "RFM Analytics Revised.sas",
+  "source_blob_sha": "eea3e353cc4b217222d48ea9fa7bd9908af8e70f",
+  "source_commit": "b07ef5133c2b00aa1e0b3032794cfa0dd6a3f659",
+  "notes": "RFM scoring script (frequency/recency/monetary FREQ, UNIVARIATE quantiles, RANK, MEANS by RFM code); the PROC IMPORT of the CSV is replaced by a 30-row datalines sample with the same column names, the rest is unchanged."
+}
